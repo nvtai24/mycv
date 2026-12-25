@@ -87,11 +87,11 @@
 % Optional first argument: live demo URL, shown under the date
 \newcommand{\resumeProjectHeading}[4][]{
   \item
-    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-      \small #2 & #4 \\
-      \small\textbf{Technologies}: \emph{#3} &
-      \ifx\relax#1\relax\else\small\href{#1}{\underline{Live Demo}}\fi \\
-    \end{tabular*}\vspace{-7pt}
+    \begin{tabularx}{0.97\textwidth}{@{}Xr@{}}
+      \small #2 & \small #4 \\
+      \multicolumn{2}{@{}l@{}}{\parbox[t]{0.97\textwidth}{\small\textbf{Technologies}: \emph{#3}\hfill
+      \ifx\relax#1\relax\else\href{#1}{\underline{Live Demo}}\fi}} \\
+    \end{tabularx}\vspace{-7pt}
 }
 
 \newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
