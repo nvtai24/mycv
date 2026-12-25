@@ -20,7 +20,7 @@ solutions.
 
 - ------------------------------------ ----------------------
     **FPT University**                     Oct 2022 -- Sep 2026
-    *Bachelor of Software Engineering*       *GPA: **3.6/4.0***
+    *Bachelor of Software Engineering*        *GPA: **8.5/10***
     ------------------------------------ ----------------------
 
 # Experience
@@ -43,10 +43,10 @@ solutions.
     and resolve technical bugs during the UAT (User Acceptance Testing)
     phase.
 
-- ----------------- ---------------------
-    **FPTU IA Lab**     Apr 2026 -- Present
+- ----------------- -----------------------
+    **FPTU IA Lab**     Apr 2026 -- Sept 2026
     *Developer*       
-    ----------------- ---------------------
+    ----------------- -----------------------
 
   -  Maintained a Kubernetes-based microservices CTF platform (FCTF),
     shipping **200+ fixes/improvements** to the contest--challenge
@@ -59,6 +59,30 @@ solutions.
   -  Set up and managed cloud infrastructure on Google Cloud for
     development and testing, and built **automated CI/CD pipelines**
     with GitHub Actions to streamline the build-and-deploy workflow.
+
+- ------------------------------- -----------------------
+    **VinSmartFuture (VinGroup)**     Sept 2026 -- Dec 2026
+    *AI Engineering Trainee*        
+    ------------------------------- -----------------------
+
+  -  Completed an intensive AI engineering program at VinUniversity,
+    exploring LLM fundamentals, prompt engineering, AI Agents, agentic
+    workflows, AI application architecture, and responsible AI through
+    hands-on labs and product development.
+
+  -  Applied AI engineering practices during a 6-week industry placement
+    at VSF, developing **VitaCode**, an internal AI Coding Agent for
+    Vingroup, based on the open-source **OpenCode**.
+
+  -  **Agent & Harness Engineering:** Customized the coding agent's
+    runtime, tool-calling workflows, context management, and execution
+    controls to support reliable and secure AI-assisted software
+    development.
+
+  -  **LLM Infrastructure & Observability:** Built a local LLM
+    infrastructure with Ollama and Langfuse, integrating Keycloak SSO,
+    secure credential management, and a dedicated LLM Gateway for
+    controlled access and request-level tracing.
 
 # Projects
 
